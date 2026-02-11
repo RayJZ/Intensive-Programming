@@ -1,0 +1,9 @@
+/Users/oliver/Desktop/Intensive Programming/build-HW4-Desktop_x86_darwin_generic_mach_o_64bit-Debug/CMakeFiles/HW4.dir
+/Users/oliver/Desktop/Intensive Programming/build-HW4-Desktop_x86_darwin_generic_mach_o_64bit-Debug/CMakeFiles/edit_cache.dir
+/Users/oliver/Desktop/Intensive Programming/build-HW4-Desktop_x86_darwin_generic_mach_o_64bit-Debug/CMakeFiles/rebuild_cache.dir
+/Users/oliver/Desktop/Intensive Programming/build-HW4-Desktop_x86_darwin_generic_mach_o_64bit-Debug/CMakeFiles/list_install_components.dir
+/Users/oliver/Desktop/Intensive Programming/build-HW4-Desktop_x86_darwin_generic_mach_o_64bit-Debug/CMakeFiles/install.dir
+/Users/oliver/Desktop/Intensive Programming/build-HW4-Desktop_x86_darwin_generic_mach_o_64bit-Debug/CMakeFiles/install/local.dir
+/Users/oliver/Desktop/Intensive Programming/build-HW4-Desktop_x86_darwin_generic_mach_o_64bit-Debug/CMakeFiles/install/strip.dir
+/Users/oliver/Desktop/Intensive Programming/build-HW4-Desktop_x86_darwin_generic_mach_o_64bit-Debug/CMakeFiles/HW4_autogen_timestamp_deps.dir
+/Users/oliver/Desktop/Intensive Programming/build-HW4-Desktop_x86_darwin_generic_mach_o_64bit-Debug/CMakeFiles/HW4_autogen.dir

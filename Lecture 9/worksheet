@@ -1,0 +1,16 @@
+1. base, parent
+2. derived, child
+3. child, parent
+4. private members of the parent class are not inherited.
+5. public members of the parent class are inherited.
+6. privacy is how what is inherited is determined.
+7. the code outputs "turtle turtle rawr\nfuzzy fuzz\nmoo
+8. that code would not work because it doesn't contain a constructor for the animals.
+
+pg. 2
+1. dynamic dispatch is the process of selecting an implementation of a polymorphic operation at runtime.
+these functions use the virtual keyword in the parent, allowing for the function to be overriden
+2. yes. they are all Animals.
+3. MakeSound for each animal
+4. GetSpeed() from Animal
+5. GetSpeed would have been overwritten

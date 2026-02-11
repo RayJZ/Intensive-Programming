@@ -1,0 +1,75 @@
+# ninja log v5
+4	101	1680837025622270561	HW4_autogen/timestamp	30ddc7a47c41fddf
+4	101	1680837025622270561	HW4_autogen/mocs_compilation.cpp	30ddc7a47c41fddf
+4	101	1680837025622270561	/Users/oliver/Desktop/Intensive Programming/build-HW4-Desktop_x86_darwin_generic_mach_o_64bit-Debug/HW4_autogen/timestamp	30ddc7a47c41fddf
+786	3024	1680836921300122802	CMakeFiles/HW4.dir/HW4_autogen/mocs_compilation.cpp.o	4d9b818e3427cc7d
+4	101	1680837025622270561	/Users/oliver/Desktop/Intensive Programming/build-HW4-Desktop_x86_darwin_generic_mach_o_64bit-Debug/HW4_autogen/mocs_compilation.cpp	30ddc7a47c41fddf
+787	3029	1680836921303970508	CMakeFiles/HW4.dir/main.cpp.o	cbc02c66f70285c4
+7	473	1680838524041421000	HW4_autogen/timestamp	30ddc7a47c41fddf
+7	473	1680838524041421000	HW4_autogen/mocs_compilation.cpp	30ddc7a47c41fddf
+7	473	1680838524041421000	/Users/oliver/Desktop/Intensive Programming/build-HW4-Desktop_x86_darwin_generic_mach_o_64bit-Debug/HW4_autogen/timestamp	30ddc7a47c41fddf
+7	473	1680838524041421000	/Users/oliver/Desktop/Intensive Programming/build-HW4-Desktop_x86_darwin_generic_mach_o_64bit-Debug/HW4_autogen/mocs_compilation.cpp	30ddc7a47c41fddf
+473	3606	1680838527176149658	CMakeFiles/HW4.dir/HW4_autogen/mocs_compilation.cpp.o	4d9b818e3427cc7d
+474	3667	1680838527238381713	CMakeFiles/HW4.dir/main.cpp.o	cbc02c66f70285c4
+6	70	1680838545904853346	HW4_autogen/timestamp	30ddc7a47c41fddf
+6	70	1680838545904853346	HW4_autogen/mocs_compilation.cpp	30ddc7a47c41fddf
+6	70	1680838545904853346	/Users/oliver/Desktop/Intensive Programming/build-HW4-Desktop_x86_darwin_generic_mach_o_64bit-Debug/HW4_autogen/timestamp	30ddc7a47c41fddf
+6	70	1680838545904853346	/Users/oliver/Desktop/Intensive Programming/build-HW4-Desktop_x86_darwin_generic_mach_o_64bit-Debug/HW4_autogen/mocs_compilation.cpp	30ddc7a47c41fddf
+7	388	1680838765560914000	HW4_autogen/timestamp	30ddc7a47c41fddf
+7	388	1680838765560914000	HW4_autogen/mocs_compilation.cpp	30ddc7a47c41fddf
+7	388	1680838765560914000	/Users/oliver/Desktop/Intensive Programming/build-HW4-Desktop_x86_darwin_generic_mach_o_64bit-Debug/HW4_autogen/timestamp	30ddc7a47c41fddf
+7	388	1680838765560914000	/Users/oliver/Desktop/Intensive Programming/build-HW4-Desktop_x86_darwin_generic_mach_o_64bit-Debug/HW4_autogen/mocs_compilation.cpp	30ddc7a47c41fddf
+6	501	1680838796419053000	HW4_autogen/timestamp	30ddc7a47c41fddf
+6	501	1680838796419053000	HW4_autogen/mocs_compilation.cpp	30ddc7a47c41fddf
+6	501	1680838796419053000	/Users/oliver/Desktop/Intensive Programming/build-HW4-Desktop_x86_darwin_generic_mach_o_64bit-Debug/HW4_autogen/timestamp	30ddc7a47c41fddf
+6	501	1680838796419053000	/Users/oliver/Desktop/Intensive Programming/build-HW4-Desktop_x86_darwin_generic_mach_o_64bit-Debug/HW4_autogen/mocs_compilation.cpp	30ddc7a47c41fddf
+501	3284	1680838799197592464	CMakeFiles/HW4.dir/HW4_autogen/mocs_compilation.cpp.o	4d9b818e3427cc7d
+502	3348	1680838799260400011	CMakeFiles/HW4.dir/main.cpp.o	cbc02c66f70285c4
+8	421	1680838828508383000	HW4_autogen/timestamp	30ddc7a47c41fddf
+8	421	1680838828508383000	HW4_autogen/mocs_compilation.cpp	30ddc7a47c41fddf
+8	421	1680838828508383000	/Users/oliver/Desktop/Intensive Programming/build-HW4-Desktop_x86_darwin_generic_mach_o_64bit-Debug/HW4_autogen/timestamp	30ddc7a47c41fddf
+8	421	1680838828508383000	/Users/oliver/Desktop/Intensive Programming/build-HW4-Desktop_x86_darwin_generic_mach_o_64bit-Debug/HW4_autogen/mocs_compilation.cpp	30ddc7a47c41fddf
+421	2900	1680838830989008761	CMakeFiles/HW4.dir/HW4_autogen/mocs_compilation.cpp.o	4d9b818e3427cc7d
+421	3058	1680838831147483381	CMakeFiles/HW4.dir/main.cpp.o	cbc02c66f70285c4
+6	581	1680838875464080000	HW4_autogen/timestamp	30ddc7a47c41fddf
+6	581	1680838875464080000	HW4_autogen/mocs_compilation.cpp	30ddc7a47c41fddf
+6	581	1680838875464080000	/Users/oliver/Desktop/Intensive Programming/build-HW4-Desktop_x86_darwin_generic_mach_o_64bit-Debug/HW4_autogen/timestamp	30ddc7a47c41fddf
+6	581	1680838875464080000	/Users/oliver/Desktop/Intensive Programming/build-HW4-Desktop_x86_darwin_generic_mach_o_64bit-Debug/HW4_autogen/mocs_compilation.cpp	30ddc7a47c41fddf
+581	3123	1680838878010353920	CMakeFiles/HW4.dir/HW4_autogen/mocs_compilation.cpp.o	4d9b818e3427cc7d
+581	3265	1680838878154743530	CMakeFiles/HW4.dir/main.cpp.o	cbc02c66f70285c4
+582	3334	1680838878225590185	CMakeFiles/HW4.dir/mainwindow.cpp.o	2b77095055e05d8b
+3334	3498	1680838878396900959	HW4.app/Contents/MacOS/HW4	fafeb98870ba22ca
+5	116	1680839453075473354	HW4_autogen/timestamp	30ddc7a47c41fddf
+5	116	1680839453075473354	HW4_autogen/mocs_compilation.cpp	30ddc7a47c41fddf
+5	116	1680839453075473354	/Users/oliver/Desktop/Intensive Programming/build-HW4-Desktop_x86_darwin_generic_mach_o_64bit-Debug/HW4_autogen/timestamp	30ddc7a47c41fddf
+5	116	1680839453075473354	/Users/oliver/Desktop/Intensive Programming/build-HW4-Desktop_x86_darwin_generic_mach_o_64bit-Debug/HW4_autogen/mocs_compilation.cpp	30ddc7a47c41fddf
+13	84	1680839468770389520	HW4_autogen/timestamp	30ddc7a47c41fddf
+13	84	1680839468770389520	HW4_autogen/mocs_compilation.cpp	30ddc7a47c41fddf
+13	84	1680839468770389520	/Users/oliver/Desktop/Intensive Programming/build-HW4-Desktop_x86_darwin_generic_mach_o_64bit-Debug/HW4_autogen/timestamp	30ddc7a47c41fddf
+13	84	1680839468770389520	/Users/oliver/Desktop/Intensive Programming/build-HW4-Desktop_x86_darwin_generic_mach_o_64bit-Debug/HW4_autogen/mocs_compilation.cpp	30ddc7a47c41fddf
+4	141	1680839617881612093	HW4_autogen/timestamp	30ddc7a47c41fddf
+4	141	1680839617881612093	HW4_autogen/mocs_compilation.cpp	30ddc7a47c41fddf
+4	141	1680839617881612093	/Users/oliver/Desktop/Intensive Programming/build-HW4-Desktop_x86_darwin_generic_mach_o_64bit-Debug/HW4_autogen/timestamp	30ddc7a47c41fddf
+4	141	1680839617881612093	/Users/oliver/Desktop/Intensive Programming/build-HW4-Desktop_x86_darwin_generic_mach_o_64bit-Debug/HW4_autogen/mocs_compilation.cpp	30ddc7a47c41fddf
+5	66	1680839660972157827	HW4_autogen/timestamp	30ddc7a47c41fddf
+5	66	1680839660972157827	HW4_autogen/mocs_compilation.cpp	30ddc7a47c41fddf
+5	66	1680839660972157827	/Users/oliver/Desktop/Intensive Programming/build-HW4-Desktop_x86_darwin_generic_mach_o_64bit-Debug/HW4_autogen/timestamp	30ddc7a47c41fddf
+5	66	1680839660972157827	/Users/oliver/Desktop/Intensive Programming/build-HW4-Desktop_x86_darwin_generic_mach_o_64bit-Debug/HW4_autogen/mocs_compilation.cpp	30ddc7a47c41fddf
+6	78	1680839727117081295	HW4_autogen/timestamp	30ddc7a47c41fddf
+6	78	1680839727117081295	HW4_autogen/mocs_compilation.cpp	30ddc7a47c41fddf
+6	78	1680839727117081295	/Users/oliver/Desktop/Intensive Programming/build-HW4-Desktop_x86_darwin_generic_mach_o_64bit-Debug/HW4_autogen/timestamp	30ddc7a47c41fddf
+6	78	1680839727117081295	/Users/oliver/Desktop/Intensive Programming/build-HW4-Desktop_x86_darwin_generic_mach_o_64bit-Debug/HW4_autogen/mocs_compilation.cpp	30ddc7a47c41fddf
+5	71	1680839772288287946	HW4_autogen/timestamp	30ddc7a47c41fddf
+5	71	1680839772288287946	HW4_autogen/mocs_compilation.cpp	30ddc7a47c41fddf
+5	71	1680839772288287946	/Users/oliver/Desktop/Intensive Programming/build-HW4-Desktop_x86_darwin_generic_mach_o_64bit-Debug/HW4_autogen/timestamp	30ddc7a47c41fddf
+5	71	1680839772288287946	/Users/oliver/Desktop/Intensive Programming/build-HW4-Desktop_x86_darwin_generic_mach_o_64bit-Debug/HW4_autogen/mocs_compilation.cpp	30ddc7a47c41fddf
+4	428	1680839817020455000	HW4_autogen/timestamp	30ddc7a47c41fddf
+4	428	1680839817020455000	HW4_autogen/mocs_compilation.cpp	30ddc7a47c41fddf
+4	428	1680839817020455000	/Users/oliver/Desktop/Intensive Programming/build-HW4-Desktop_x86_darwin_generic_mach_o_64bit-Debug/HW4_autogen/timestamp	30ddc7a47c41fddf
+4	428	1680839817020455000	/Users/oliver/Desktop/Intensive Programming/build-HW4-Desktop_x86_darwin_generic_mach_o_64bit-Debug/HW4_autogen/mocs_compilation.cpp	30ddc7a47c41fddf
+428	3466	1680839820061360054	CMakeFiles/HW4.dir/HW4_autogen/mocs_compilation.cpp.o	4d9b818e3427cc7d
+429	3468	1680839820063658596	CMakeFiles/HW4.dir/main.cpp.o	cbc02c66f70285c4
+4	96	1680840115187795174	HW4_autogen/timestamp	30ddc7a47c41fddf
+4	96	1680840115187795174	HW4_autogen/mocs_compilation.cpp	30ddc7a47c41fddf
+4	96	1680840115187795174	/Users/oliver/Desktop/Intensive Programming/build-HW4-Desktop_x86_darwin_generic_mach_o_64bit-Debug/HW4_autogen/timestamp	30ddc7a47c41fddf
+4	96	1680840115187795174	/Users/oliver/Desktop/Intensive Programming/build-HW4-Desktop_x86_darwin_generic_mach_o_64bit-Debug/HW4_autogen/mocs_compilation.cpp	30ddc7a47c41fddf

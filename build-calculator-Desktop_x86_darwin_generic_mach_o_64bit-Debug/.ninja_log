@@ -1,0 +1,95 @@
+# ninja log v5
+1809	1935	1679441561830050201	calculator.app/Contents/MacOS/calculator	9c5248c002bb68da
+1122	4208	1679441149226191438	CMakeFiles/calculator.dir/main.cpp.o	e6cd39796ff24427
+150	1809	1679441561698402077	CMakeFiles/calculator.dir/calculator.cpp.o	de0df468d61bf779
+1122	4065	1679441149080692612	CMakeFiles/calculator.dir/calculator_autogen/mocs_compilation.cpp.o	d96bc8a2f8fc6ee9
+4	147	1679441560045752457	/Users/oliver/Desktop/Intensive Programming/build-calculator-Desktop_x86_darwin_generic_mach_o_64bit-Debug/calculator_autogen/mocs_compilation.cpp	69baf0746035732
+4	147	1679441560045752457	/Users/oliver/Desktop/Intensive Programming/build-calculator-Desktop_x86_darwin_generic_mach_o_64bit-Debug/calculator_autogen/timestamp	69baf0746035732
+4	147	1679441560045752457	calculator_autogen/mocs_compilation.cpp	69baf0746035732
+4	147	1679441560045752457	calculator_autogen/timestamp	69baf0746035732
+6	630	1679442257394608000	calculator_autogen/timestamp	69baf0746035732
+6	630	1679442257394608000	calculator_autogen/mocs_compilation.cpp	69baf0746035732
+6	630	1679442257394608000	/Users/oliver/Desktop/Intensive Programming/build-calculator-Desktop_x86_darwin_generic_mach_o_64bit-Debug/calculator_autogen/timestamp	69baf0746035732
+6	630	1679442257394608000	/Users/oliver/Desktop/Intensive Programming/build-calculator-Desktop_x86_darwin_generic_mach_o_64bit-Debug/calculator_autogen/mocs_compilation.cpp	69baf0746035732
+630	3696	1679442260469897572	CMakeFiles/calculator.dir/calculator_autogen/mocs_compilation.cpp.o	d96bc8a2f8fc6ee9
+630	3711	1679442260482004213	CMakeFiles/calculator.dir/main.cpp.o	e6cd39796ff24427
+6	84	1679442269990236594	calculator_autogen/timestamp	69baf0746035732
+6	84	1679442269990236594	calculator_autogen/mocs_compilation.cpp	69baf0746035732
+6	84	1679442269990236594	/Users/oliver/Desktop/Intensive Programming/build-calculator-Desktop_x86_darwin_generic_mach_o_64bit-Debug/calculator_autogen/timestamp	69baf0746035732
+6	84	1679442269990236594	/Users/oliver/Desktop/Intensive Programming/build-calculator-Desktop_x86_darwin_generic_mach_o_64bit-Debug/calculator_autogen/mocs_compilation.cpp	69baf0746035732
+8	101	1679442301287823701	calculator_autogen/timestamp	69baf0746035732
+8	101	1679442301287823701	calculator_autogen/mocs_compilation.cpp	69baf0746035732
+8	101	1679442301287823701	/Users/oliver/Desktop/Intensive Programming/build-calculator-Desktop_x86_darwin_generic_mach_o_64bit-Debug/calculator_autogen/timestamp	69baf0746035732
+8	101	1679442301287823701	/Users/oliver/Desktop/Intensive Programming/build-calculator-Desktop_x86_darwin_generic_mach_o_64bit-Debug/calculator_autogen/mocs_compilation.cpp	69baf0746035732
+105	2094	1679442303266737976	CMakeFiles/calculator.dir/calculator.cpp.o	de0df468d61bf779
+2094	2223	1679442303405511606	calculator.app/Contents/MacOS/calculator	9c5248c002bb68da
+5	86	1679442411964440948	calculator_autogen/timestamp	69baf0746035732
+5	86	1679442411964440948	calculator_autogen/mocs_compilation.cpp	69baf0746035732
+5	86	1679442411964440948	/Users/oliver/Desktop/Intensive Programming/build-calculator-Desktop_x86_darwin_generic_mach_o_64bit-Debug/calculator_autogen/timestamp	69baf0746035732
+5	86	1679442411964440948	/Users/oliver/Desktop/Intensive Programming/build-calculator-Desktop_x86_darwin_generic_mach_o_64bit-Debug/calculator_autogen/mocs_compilation.cpp	69baf0746035732
+6	94	1679442418999695323	calculator_autogen/timestamp	69baf0746035732
+6	94	1679442418999695323	calculator_autogen/mocs_compilation.cpp	69baf0746035732
+6	94	1679442418999695323	/Users/oliver/Desktop/Intensive Programming/build-calculator-Desktop_x86_darwin_generic_mach_o_64bit-Debug/calculator_autogen/timestamp	69baf0746035732
+6	94	1679442418999695323	/Users/oliver/Desktop/Intensive Programming/build-calculator-Desktop_x86_darwin_generic_mach_o_64bit-Debug/calculator_autogen/mocs_compilation.cpp	69baf0746035732
+96	2004	1679442420894869067	CMakeFiles/calculator.dir/calculator.cpp.o	de0df468d61bf779
+2004	2137	1679442421038114289	calculator.app/Contents/MacOS/calculator	9c5248c002bb68da
+4	85	1679442545018403613	calculator_autogen/timestamp	69baf0746035732
+4	85	1679442545018403613	calculator_autogen/mocs_compilation.cpp	69baf0746035732
+4	85	1679442545018403613	/Users/oliver/Desktop/Intensive Programming/build-calculator-Desktop_x86_darwin_generic_mach_o_64bit-Debug/calculator_autogen/timestamp	69baf0746035732
+4	85	1679442545018403613	/Users/oliver/Desktop/Intensive Programming/build-calculator-Desktop_x86_darwin_generic_mach_o_64bit-Debug/calculator_autogen/mocs_compilation.cpp	69baf0746035732
+89	2273	1679442547194902411	CMakeFiles/calculator.dir/calculator.cpp.o	de0df468d61bf779
+2274	2407	1679442547336331221	calculator.app/Contents/MacOS/calculator	9c5248c002bb68da
+5	74	1679442701128428027	calculator_autogen/timestamp	69baf0746035732
+5	74	1679442701128428027	calculator_autogen/mocs_compilation.cpp	69baf0746035732
+5	74	1679442701128428027	/Users/oliver/Desktop/Intensive Programming/build-calculator-Desktop_x86_darwin_generic_mach_o_64bit-Debug/calculator_autogen/timestamp	69baf0746035732
+5	74	1679442701128428027	/Users/oliver/Desktop/Intensive Programming/build-calculator-Desktop_x86_darwin_generic_mach_o_64bit-Debug/calculator_autogen/mocs_compilation.cpp	69baf0746035732
+4	78	1679442740204444530	calculator_autogen/timestamp	69baf0746035732
+4	78	1679442740204444530	calculator_autogen/mocs_compilation.cpp	69baf0746035732
+4	78	1679442740204444530	/Users/oliver/Desktop/Intensive Programming/build-calculator-Desktop_x86_darwin_generic_mach_o_64bit-Debug/calculator_autogen/timestamp	69baf0746035732
+4	78	1679442740204444530	/Users/oliver/Desktop/Intensive Programming/build-calculator-Desktop_x86_darwin_generic_mach_o_64bit-Debug/calculator_autogen/mocs_compilation.cpp	69baf0746035732
+81	2088	1679442742191609943	CMakeFiles/calculator.dir/calculator.cpp.o	de0df468d61bf779
+2089	2301	1679442742418753475	calculator.app/Contents/MacOS/calculator	9c5248c002bb68da
+5	149	1679444087172565481	calculator_autogen/timestamp	69baf0746035732
+5	149	1679444087172565481	calculator_autogen/mocs_compilation.cpp	69baf0746035732
+5	149	1679444087172565481	/Users/oliver/Desktop/Intensive Programming/build-calculator-Desktop_x86_darwin_generic_mach_o_64bit-Debug/calculator_autogen/timestamp	69baf0746035732
+5	149	1679444087172565481	/Users/oliver/Desktop/Intensive Programming/build-calculator-Desktop_x86_darwin_generic_mach_o_64bit-Debug/calculator_autogen/mocs_compilation.cpp	69baf0746035732
+6	78	1679444102661113113	calculator_autogen/timestamp	69baf0746035732
+6	78	1679444102661113113	calculator_autogen/mocs_compilation.cpp	69baf0746035732
+6	78	1679444102661113113	/Users/oliver/Desktop/Intensive Programming/build-calculator-Desktop_x86_darwin_generic_mach_o_64bit-Debug/calculator_autogen/timestamp	69baf0746035732
+6	78	1679444102661113113	/Users/oliver/Desktop/Intensive Programming/build-calculator-Desktop_x86_darwin_generic_mach_o_64bit-Debug/calculator_autogen/mocs_compilation.cpp	69baf0746035732
+80	1911	1679444104480139832	CMakeFiles/calculator.dir/calculator.cpp.o	de0df468d61bf779
+1911	2080	1679444104658669300	calculator.app/Contents/MacOS/calculator	9c5248c002bb68da
+5	93	1679444168229867727	calculator_autogen/timestamp	69baf0746035732
+5	93	1679444168229867727	calculator_autogen/mocs_compilation.cpp	69baf0746035732
+5	93	1679444168229867727	/Users/oliver/Desktop/Intensive Programming/build-calculator-Desktop_x86_darwin_generic_mach_o_64bit-Debug/calculator_autogen/timestamp	69baf0746035732
+5	93	1679444168229867727	/Users/oliver/Desktop/Intensive Programming/build-calculator-Desktop_x86_darwin_generic_mach_o_64bit-Debug/calculator_autogen/mocs_compilation.cpp	69baf0746035732
+3	71	1679444181531978119	calculator_autogen/timestamp	69baf0746035732
+3	71	1679444181531978119	calculator_autogen/mocs_compilation.cpp	69baf0746035732
+3	71	1679444181531978119	/Users/oliver/Desktop/Intensive Programming/build-calculator-Desktop_x86_darwin_generic_mach_o_64bit-Debug/calculator_autogen/timestamp	69baf0746035732
+3	71	1679444181531978119	/Users/oliver/Desktop/Intensive Programming/build-calculator-Desktop_x86_darwin_generic_mach_o_64bit-Debug/calculator_autogen/mocs_compilation.cpp	69baf0746035732
+73	2024	1679444183463091177	CMakeFiles/calculator.dir/calculator.cpp.o	de0df468d61bf779
+2025	2152	1679444183609216291	calculator.app/Contents/MacOS/calculator	9c5248c002bb68da
+5	90	1679444309744741505	calculator_autogen/timestamp	69baf0746035732
+5	90	1679444309744741505	calculator_autogen/mocs_compilation.cpp	69baf0746035732
+5	90	1679444309744741505	/Users/oliver/Desktop/Intensive Programming/build-calculator-Desktop_x86_darwin_generic_mach_o_64bit-Debug/calculator_autogen/timestamp	69baf0746035732
+5	90	1679444309744741505	/Users/oliver/Desktop/Intensive Programming/build-calculator-Desktop_x86_darwin_generic_mach_o_64bit-Debug/calculator_autogen/mocs_compilation.cpp	69baf0746035732
+5	75	1679444335822802140	calculator_autogen/timestamp	69baf0746035732
+5	75	1679444335822802140	calculator_autogen/mocs_compilation.cpp	69baf0746035732
+5	75	1679444335822802140	/Users/oliver/Desktop/Intensive Programming/build-calculator-Desktop_x86_darwin_generic_mach_o_64bit-Debug/calculator_autogen/timestamp	69baf0746035732
+5	75	1679444335822802140	/Users/oliver/Desktop/Intensive Programming/build-calculator-Desktop_x86_darwin_generic_mach_o_64bit-Debug/calculator_autogen/mocs_compilation.cpp	69baf0746035732
+78	1880	1679444337605360958	CMakeFiles/calculator.dir/calculator.cpp.o	de0df468d61bf779
+1880	2007	1679444337749146752	calculator.app/Contents/MacOS/calculator	9c5248c002bb68da
+6	599	1679444417640320000	calculator_autogen/timestamp	69baf0746035732
+6	599	1679444417640320000	calculator_autogen/mocs_compilation.cpp	69baf0746035732
+6	599	1679444417640320000	/Users/oliver/Desktop/Intensive Programming/build-calculator-Desktop_x86_darwin_generic_mach_o_64bit-Debug/calculator_autogen/timestamp	69baf0746035732
+6	599	1679444417640320000	/Users/oliver/Desktop/Intensive Programming/build-calculator-Desktop_x86_darwin_generic_mach_o_64bit-Debug/calculator_autogen/mocs_compilation.cpp	69baf0746035732
+599	3180	1679444420225098059	CMakeFiles/calculator.dir/calculator_autogen/mocs_compilation.cpp.o	d96bc8a2f8fc6ee9
+599	3343	1679444420385741220	CMakeFiles/calculator.dir/main.cpp.o	e6cd39796ff24427
+600	3500	1679444420529657064	CMakeFiles/calculator.dir/calculator.cpp.o	de0df468d61bf779
+3500	3627	1679444420685013754	calculator.app/Contents/MacOS/calculator	9c5248c002bb68da
+4	90	1679444454372213656	calculator_autogen/timestamp	69baf0746035732
+4	90	1679444454372213656	calculator_autogen/mocs_compilation.cpp	69baf0746035732
+4	90	1679444454372213656	/Users/oliver/Desktop/Intensive Programming/build-calculator-Desktop_x86_darwin_generic_mach_o_64bit-Debug/calculator_autogen/timestamp	69baf0746035732
+4	90	1679444454372213656	/Users/oliver/Desktop/Intensive Programming/build-calculator-Desktop_x86_darwin_generic_mach_o_64bit-Debug/calculator_autogen/mocs_compilation.cpp	69baf0746035732
+98	1841	1679444456112953023	CMakeFiles/calculator.dir/calculator.cpp.o	de0df468d61bf779
+1842	1964	1679444456242487228	calculator.app/Contents/MacOS/calculator	9c5248c002bb68da
